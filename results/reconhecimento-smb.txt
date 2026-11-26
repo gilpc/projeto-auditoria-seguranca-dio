@@ -1,0 +1,20 @@
+# Nmap 7.94 scan initiated Thu Nov 26 11:51:45 2026 as: nmap -sV --script smb-protocols,smb-security-mode -p 139,445 -oN /home/kali/projeto-dio/results/reconhecimento-smb.txt 192.168.147.128
+Nmap scan report for 192.168.147.128
+Host is up (0.0014s latency).
+
+PORT    STATE SERVICE     VERSION
+139/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+445/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+
+Host script results:
+| smb-security-mode: 
+|   account_used: guest
+|   authentication_level: user
+|   challenge_response: supported
+|_  message_signing: disabled (dangerous, but default)
+| smb-protocols: 
+|   dialects: 
+|_    NT LM 0.12 (SMBv1) [dangerous, but default]
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Nov 26 11:52:09 2026 -- 1 IP address (1 host up) scanned in 24.37 seconds
